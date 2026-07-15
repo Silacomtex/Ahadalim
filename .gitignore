@@ -1,0 +1,14 @@
+# Dependencies — the platform runs `npm install` itself
+node_modules/
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# Build output and caches
+dist/
+build/
+.cache/
+*.log
+npm-debug.log*

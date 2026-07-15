@@ -1,0 +1,14 @@
+{
+  "name": "ahadalim",
+  "version": "1.0.0",
+  "description": "Ahadalim Node.js application",
+  "main": "server.js",
+  "scripts": {
+    "build": "echo \"No build step required\"",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
